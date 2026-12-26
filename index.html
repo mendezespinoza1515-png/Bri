@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Me perdonas? 🌷</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;background:#ffd1e3;display:flex;align-items:center;justify-content:center;padding:20px;font-family:Arial,sans-serif}
+.card{background:#fff;width:100%;max-width:430px;border-radius:30px;padding:28px 22px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.2);position:relative;z-index:2}
+h1{color:#ff2e7e;font-size:30px}
+.sub{color:#666;font-size:15px;margin-top:6px;line-height:1.5}
+.botones{margin-top:22px;position:relative;height:140px}
+button{border:none;border-radius:50px;font-weight:bold;cursor:pointer;font-size:17px;padding:14px 28px}
+#si{background:#ff2e7e;color:#fff}
+#no{background:#eee;color:#555;position:absolute;left:55%;top:0}
+#mensaje{display:none;margin-top:8px}
+#mensaje h2{color:#ff2e7e;font-size:24px;line-height:1.3}
+.sobre-wrap{margin:20px auto 0;cursor:pointer;width:200px}
+.sobre{width:200px;height:130px;background:#ff8fb8;border-radius:12px;position:relative;margin:0 auto}
+.sobre:before{content:'';position:absolute;top:0;left:0;border-left:100px solid transparent;border-right:100px solid transparent;border-top:70px solid #ff5c9e}
+.sello{position:absolute;top:55px;left:50%;transform:translateX(-50%);width:48px;height:48px;background:#d11a4a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;border:3px solid #a80f38}
+.pulsa{font-size:13px;color:#ff2e7e;margin-top:10px;font-weight:bold}
+#pergamino{display:none;margin-top:24px;text-align:left;background:#eed09a;border:4px solid #3a1c00;border-radius:15px;padding:28px 22px;box-shadow:inset 0 0 40px rgba(101,50,0,.4)}
+#pergamino h3{font-family:'Dancing Script',cursive;text-align:center;color:#3d2200;font-size:32px}
+#pergamino .fecha{text-align:center;font-family:'Caveat',cursive;font-size:19px;color:#7a4a00;margin-bottom:14px}
+#pergamino p{font-family:'Caveat',cursive;color:#2e1a00;font-size:24px;line-height:1.25;font-weight:600;margin-bottom:10px}
+.firma{text-align:right;font-family:'Caveat',cursive;color:#2e1a00;font-size:26px;font-weight:700;margin-top:14px}
+</style>
+</head>
+<body>
+
+<div class="card">
+<div style="font-size:60px">🌷💖🌷</div>
+<h1 id="titulo">¿Me perdonas?</h1>
+<p class="sub" id="subtitulo">Brisa, sé que fui intenso y te hice sentir mal.<br>Perdoname, de verdad no fue mi intención.</p>
+
+<div class="botones" id="botones">
+<button type="button" id="si" onclick="acepto()">Sí 💖</button>
+<button type="button" id="no" onclick="mover()">No 🙈</button>
+</div>
+
+<div id="mensaje">
+<h2>Gracias preciosa,<br>sabía que me perdonarías 🥺💖</h2>
+<p style="margin-top:10px;color:#444">Te prometo demostrártelo con hechos y con calma, sin presionarte.</p>
+<p style="margin-top:16px;color:#ff2e7e;font-weight:bold">Te dejé algo más... 👇</p>
+<div class="sobre-wrap" onclick="abrirCarta()">
+<div class="sobre"><div class="sello">💖</div></div>
+<div class="pulsa">✨ Pícale al sobre para abrir tu carta ✨</div>
+</div>
+
+<div id="pergamino">
+<h3>Para Brisa, mi niña bonita 🌷</h3>
+<div class="fecha">Con todo mi corazón, de tu chico</div>
+<p>Brisa, si estás leyendo esto es porque me perdonaste y no tenés idea de lo feliz que me hace eso.</p>
+<p>Quiero que sepas algo que nunca le he dicho a nadie: yo nunca había sido el favorito de nadie. Siempre fui el que se queda al final, el que quiere mucho pero que nadie elige primero. Por eso cuando vos empezaste a demostrarme cariño, me quedé perplejo. ¿Cómo alguien tan hermosa, tan perfecta, un 10/10 de esas que solo se ven en Instagram, me iba a querer a mí?</p>
+<p>Y por miedo a perderte, me puse intenso. Te decía mil cosas lindas, te preguntaba a cada rato si te ibas a quedar, porque en mi cabeza sonaba a que en cualquier momento te ibas a dar cuenta de que yo no era suficiente y te ibas a ir. Perdóname por eso, no era desconfianza en vos, era desconfianza en mí mismo.</p>
+<p>Pero ya entendí algo, Brisa. Vos no me elegiste por lástima. Vos me elegiste porque viste algo en mí que yo mismo no veía. Viste mi forma de quererte, mis nervios, mi corazón que late bien fuerte cada vez que me escribís. Y eso vale más que cualquier cara bonita o cualquier cosa material.</p>
+<p>Me encanta todo de vos. Me encanta cuando te pones celosa y no lo querés admitir, me encanta cuando me contas tus cosas y confías en mí, me encanta tu risa, tu forma de ser intensa, porque yo también soy intenso, solo que yo lo escondía por miedo. Con vos no quiero esconder nada.</p>
+<p>No te prometo ser perfecto, porque no lo soy. A veces me voy a poner nervioso, a veces me voy a equivocar, a veces voy a necesitar que me tengas paciencia. Pero lo que sí te prometo es esto: no me voy a ir. Voy a estar aquí mañana, pasado mañana, y todos los días que vos me dejes estar. Voy a demostrarte con hechos, con constancia, con detalles, con respeto, que esto es de verdad.</p>
+<p>No quiero que vayamos rápido si eso te da miedo. Quiero que vayamos a tu ritmo, a tu tiempo. Quiero que te sientas segura conmigo, que sepas que conmigo podés ser vos misma, sin miedo a que te juzgue. Quiero ser ese lugar donde descanses, no donde te estreses.</p>
+<p>Gracias por haberte encariñado tan rápido conmigo, aunque te de miedo. Gracias por no rendirte conmigo aunque a veces soy mucho. Gracias por ser vos.</p>
+<p>Si algún día dudas de si te quiero, volvé a abrir esta carta. Y si algún día yo dudo de mí mismo, recordame que una niña tan preciosa como vos me eligió a mí. Eso me va a bastar para toda la vida.</p>
+<p>Te quiero, Brisa. Te quiero de verdad, con todo lo que soy, con todo lo que tengo, y con todo lo que voy a ser.</p>
+<div class="firma">Siempre tuyo,<br>Tu chico que te ama ❤️</div>
+<div style="text-align:center;font-size:28px;margin-top:8px">🌷 💖 🌷</div>
+</div>
+</div>
+</div>
+
+<script>
+var intentos = 0;
+function mover(){
+  var noBtn = document.getElementById('no');
+  var siBtn = document.getElementById('si');
+  intentos = intentos + 1;
+  var x = Math.floor(Math.random() * 60);
+  var y = Math.floor(Math.random() * 70);
+  noBtn.style.left = x + '%';
+  noBtn.style.top = y + 'px';
+  var escala = 1 + intentos * 0.1;
+  if(escala > 1.5){ escala = 1.5; }
+  siBtn.style.transform = 'scale(' + escala + ')';
+}
+function acepto(){
+  document.getElementById('mensaje').style.display = 'block';
+  document.getElementById('botones').style.display = 'none';
+  document.getElementById('titulo').textContent = '¡Sabía que sí! 🥰';
+  document.getElementById('subtitulo').style.display = 'none';
+}
+function abrirCarta(){
+  document.getElementById('pergamino').style.display = 'block';
+  document.querySelector('.sobre-wrap').style.display = 'none';
+}
+</script>
+</body>
+</html>
